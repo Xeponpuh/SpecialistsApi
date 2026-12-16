@@ -1,0 +1,6 @@
+@SpecialistsApi_HostAddress = http://localhost:5260
+
+GET {{SpecialistsApi_HostAddress}}/api/specialists
+Accept: application/json
+
+###
