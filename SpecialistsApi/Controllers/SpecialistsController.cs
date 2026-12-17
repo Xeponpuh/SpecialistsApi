@@ -66,7 +66,9 @@ public class SpecialistsController: ControllerBase
             return NotFound();
         }
 
-        var result = _db.Specialists.ToListAsync();
+        _db.Specialists.Remove(spec);
+        await _db.SaveChangesAsync();
+        var result = await _db.Specialists.ToListAsync();
         return Ok(result);
     }
 
@@ -80,6 +82,7 @@ public class SpecialistsController: ControllerBase
 
         spec.Name = updated.Name;
         spec.Level = updated.Level;
+        await _db.SaveChangesAsync();
         return Ok(spec);
     }
 }

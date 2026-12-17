@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SpecialistsApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d2c17f96cf0acb9f93d5e4f7c08a907003c20f38")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+13f305daa9fe8d3b865f8eec29534c9a89112e4f")]
 [assembly: System.Reflection.AssemblyProductAttribute("SpecialistsApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SpecialistsApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
